@@ -36,7 +36,10 @@
   /* Navegação */
   .nav{position:sticky;top:0;z-index:30;background:rgba(251,247,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:18px}
-  .nav img{height:46px;width:auto}
+  .brand{display:flex;flex-direction:column;line-height:1.05}
+  .brand b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:30px;color:var(--rose-deep)}
+  .brand span{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft);margin-top:3px}
+  .hero-logo{width:min(460px,92%);height:auto;margin:0 0 26px}
   .nav ul{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0;font-size:16px}
   .nav ul a:not(.btn){color:var(--ink-soft);padding:6px 0;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
   .nav ul a:not(.btn):hover{color:var(--rose-deep);border-color:var(--rose)}
@@ -124,7 +127,8 @@
     .svc{grid-template-columns:1fr;gap:6px}
     .steps{grid-template-columns:1fr}
     .nav ul li:not(:last-child){display:none}
-    .nav img{height:40px}
+    .brand b{font-size:26px}
+    .hero-logo{width:min(340px,100%)}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   .checks{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 40px}
@@ -144,6 +148,8 @@
   .modes .mode svg{stroke:var(--blush)}
   .modes .mode span{color:var(--white);opacity:.8}
   .modes .head2{font-size:14px;letter-spacing:.06em;color:var(--blush);margin:0 0 10px}
+  .ch .soc{display:flex;gap:12px;margin-top:8px}
+  .ch .soc a{width:52px;height:52px;padding:0;border-radius:50%;justify-content:center}
 </style>
 </head>
 <body>
@@ -151,9 +157,8 @@
 
 <nav class="nav" aria-label="Principal">
   <div class="wrap">
-    <a href="#topo" aria-label="Patrícia Costa, início"><img src="logo.png" alt="Patrícia Costa, Assistente Social"></a>
+    <a class="brand" href="#topo" aria-label="Patrícia Costa, Assistente Social, início"><b>Patrícia Costa</b><span>Assistente Social</span></a>
     <ul>
-      <li><a href="#sobre">Sobre mim</a></li>
       <li><a href="#servicos">Serviços</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
@@ -164,11 +169,12 @@
 <header class="hero" id="topo">
   <div class="wrap">
     <div>
+      <img class="hero-logo" src="logo.png" alt="Patrícia Costa, Assistente Social">
       <p class="kicker">Consultoria e Intervenção Social</p>
       <h1>Apoio social com <em>ética</em>, proximidade e respeito por cada família.</h1>
       <p class="lead">Promover direitos, fortalecer pessoas e construir soluções.</p>
       <div class="actions">
-        <a class="btn btn-solid" href="#sobre">Conhecer o meu trabalho</a>
+        <a class="btn btn-solid" href="#servicos">Ver serviços</a>
       </div>
     </div>
   </div>
@@ -192,21 +198,6 @@
     </ul>
   </div>
 </div>
-
-<section class="about" id="sobre">
-  <div class="wrap">
-    <div>
-      <h2>Quem sou eu</h2>
-      <p>O projeto Patrícia Costa, Assistente Social, nasce do compromisso de oferecer consultoria e intervenção social próximas de cada pessoa e de cada realidade.</p>
-      <p>Acredito que cada pessoa e cada família têm uma história única, recursos próprios e potencialidades que podem ser mobilizadas para enfrentar desafios e construir novos caminhos. Por isso, a minha intervenção assenta na escuta ativa, na valorização das capacidades individuais e familiares e na construção conjunta de respostas.</p>
-      <p>A minha prática orienta-se pelos princípios éticos do Serviço Social: dignidade humana, autodeterminação, justiça social, confidencialidade e trabalho em rede.</p>
-      <p class="closing">Cada realidade é única. Cada intervenção também deve ser.</p>
-    </div>
-    <div class="mv">
-      <div><h3>Formação académica</h3><ul><li>Licenciatura em Serviço Social</li><li>Especialização em Cuidados Paliativos</li><li>Técnica de Apoio à Vítima</li><li>Mestrado em Ciências Forenses (a frequentar)</li></ul></div>
-    </div>
-  </div>
-</section>
 
 <section id="areas" style="padding-bottom:0">
   <div class="wrap">
@@ -249,14 +240,10 @@
         <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 6.5l9 6 9-6"/></svg>
         <div><small>E-mail</small><span>patriciacosta.ss.as@gmail.com</span></div>
       </a>
-      <a href="https://www.instagram.com/patriciacosta.assistentesocial" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>
-        <div><small>Instagram</small><span>@patriciacosta.assistentesocial</span></div>
-      </a>
-      <a href="https://www.facebook.com/patriciacosta.assistentesocial" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg>
-        <div><small>Facebook</small><span>@patriciacosta.assistentesocial</span></div>
-      </a>
+        <p class="soc">
+        <a href="https://www.instagram.com/patriciacosta.assistentesocial" target="_blank" rel="noopener" aria-label="Instagram de Patrícia Costa" title="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/patriciacosta.assistentesocial" target="_blank" rel="noopener" aria-label="Facebook de Patrícia Costa" title="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5A.5.5 0 0 1 14 8Z"/></svg></a>
+      </p>
     </div>
   </div>
 </section>
@@ -264,7 +251,7 @@
 
 <footer>
   <div class="wrap">
-    <p>Patrícia Costa, Assistente Social (Cédula Profissional n.º 12697, OAS) | Técnica de Apoio à Vítima (TAV) | Mestranda em Ciências Forenses</p>
+    <p>Patrícia Costa, Assistente Social (Cédula Profissional n.º 12697, OAS) | Técnica de Apoio à Vítima (TAV)</p>
     <p><a href="privacidade.html">Consentimento Informado e Política de Privacidade (RGPD)</a></p>
   </div>
 </footer>
