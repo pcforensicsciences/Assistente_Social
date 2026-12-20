@@ -4,7 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Patrícia Costa | Assistente Social</title>
-<meta name="description" content="Consultoria e intervenção social centrada na família, infância e juventude. Atendimento online e presencial, mediante disponibilidade.">
+<meta name="description" content="Consultoria e intervenção social centrada na família, infância e juventude. Atendimento online e presencial em Rio Tinto, Gondomar, mediante disponibilidade.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237d4f64'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Georgia,serif' font-style='italic'%3EPC%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:title" content="Patrícia Costa | Assistente Social">
+<meta property="og:description" content="Consultoria e intervenção social para crianças, jovens, famílias e instituições. Atendimento online e presencial em Rio Tinto, Gondomar, mediante disponibilidade.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -34,12 +39,9 @@
   .btn-line:hover{background:var(--rose-deep);color:var(--white)}
 
   /* Navegação */
-  .nav{position:sticky;top:0;z-index:30;background:rgba(251,247,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:18px}
-  .brand{display:flex;flex-direction:column;line-height:1.05}
-  .brand b{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:30px;color:var(--rose-deep)}
-  .brand span{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft);margin-top:3px}
-  .hero-logo{width:min(460px,92%);height:auto;margin:0 0 26px}
+  .nav{position:relative;z-index:30;background:rgba(251,247,245,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:116px;padding-top:10px;padding-bottom:10px;gap:18px}
+  .logo{height:92px;width:auto}
   .nav ul{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0;font-size:16px}
   .nav ul a:not(.btn){color:var(--ink-soft);padding:6px 0;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
   .nav ul a:not(.btn):hover{color:var(--rose-deep);border-color:var(--rose)}
@@ -127,8 +129,8 @@
     .svc{grid-template-columns:1fr;gap:6px}
     .steps{grid-template-columns:1fr}
     .nav ul li:not(:last-child){display:none}
-    .brand b{font-size:26px}
-    .hero-logo{width:min(340px,100%)}
+    .nav .wrap{min-height:92px}
+    .logo{height:68px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   .checks{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 40px}
@@ -150,6 +152,10 @@
   .modes .head2{font-size:14px;letter-spacing:.06em;color:var(--blush);margin:0 0 10px}
   .ch .soc{display:flex;gap:12px;margin-top:8px}
   .ch .soc a{width:52px;height:52px;padding:0;border-radius:50%;justify-content:center}
+  .conf{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:16px;color:var(--ink-soft)}
+  .conf svg{flex-shrink:0;width:18px;height:18px;stroke:var(--rose-deep)}
+  .alert{background:var(--rose-pale);border-top:1px solid var(--line);padding:26px 0;font-size:16px;color:var(--ink-soft)}
+  .alert b{color:var(--ink);font-weight:500}
 </style>
 </head>
 <body>
@@ -157,10 +163,10 @@
 
 <nav class="nav" aria-label="Principal">
   <div class="wrap">
-    <a class="brand" href="#topo" aria-label="Patrícia Costa, Assistente Social, início"><b>Patrícia Costa</b><span>Assistente Social</span></a>
+    <a href="#topo" aria-label="Patrícia Costa, Assistente Social, início"><img class="logo" src="logo.png" alt="Patrícia Costa, Assistente Social"></a>
     <ul>
       <li><a href="#servicos">Serviços</a></li>
-      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#contacto">Contacto e marcação</a></li>
     </ul>
   </div>
 </nav>
@@ -169,13 +175,13 @@
 <header class="hero" id="topo">
   <div class="wrap">
     <div>
-      <img class="hero-logo" src="logo.png" alt="Patrícia Costa, Assistente Social">
       <p class="kicker">Consultoria e Intervenção Social</p>
       <h1>Apoio social com <em>ética</em>, proximidade e respeito por cada família.</h1>
       <p class="lead">Promover direitos, fortalecer pessoas e construir soluções.</p>
       <div class="actions">
         <a class="btn btn-solid" href="#servicos">Ver serviços</a>
       </div>
+      <p class="conf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Atendimento confidencial, com respeito pela dignidade e pelas decisões de cada pessoa.</p>
     </div>
   </div>
 </header>
@@ -189,11 +195,11 @@
       </li>
       <li>
         <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="2.8"/><circle cx="17" cy="9" r="2.2"/><path d="M4 20v-1.5A4.5 4.5 0 0 1 8.5 14h1A4.5 4.5 0 0 1 14 18.5V20"/><path d="M15 14.3A3.6 3.6 0 0 1 20 17.7V20"/></svg>
-        <div><b>Técnica de Apoio à Vítima</b><span>Formação específica</span></div>
+        <div><b>Técnica de Apoio à Vítima</b></div>
       </li>
       <li>
         <svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5Z"/><path d="M7 11.5V16c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5v-4.5"/></svg>
-        <div><b>Mestranda em Ciências Forenses</b><span>A frequentar</span></div>
+        <div><b>Mestranda em Ciências Forenses</b></div>
       </li>
     </ul>
   </div>
@@ -203,6 +209,7 @@
   <div class="wrap">
     <div class="head" style="margin-bottom:0">
       <h2>Áreas de intervenção</h2>
+      <p>Trabalho com crianças, jovens, famílias e instituições.</p>
       <div class="tags">
         <span>Família</span><span>Infância</span><span>Juventude</span><span>Inclusão Social</span><span>Direitos Sociais</span><span>Intervenção Comunitária</span><span>Apoio a Vítimas</span>
       </div>
@@ -216,8 +223,7 @@
       <h2>Como posso ajudar</h2>
       <p>Um apoio rigoroso e ajustado às necessidades identificadas em cada situação.</p>
     </div>
-    <div><div class="svc"><h3>Avaliação Social</h3><p>Análise técnica da situação social, familiar e comunitária.</p></div><div class="svc"><h3>Acompanhamento Familiar</h3><p>Acompanhamento personalizado na definição e concretização de objetivos.</p></div><div class="svc"><h3>Direitos, Apoios e Benefícios</h3><p>Informação, orientação e apoio no acesso a recursos e prestações sociais.</p></div><div class="svc"><h3>Mediação e Trabalho em Rede</h3><p>Articulação entre pessoas, famílias, instituições e serviços.</p></div><div class="svc"><h3>Apoio em Situações de Vulnerabilidade</h3><p>Intervenção em situações de risco, exclusão social ou crise familiar.</p></div><div class="svc"><h3>Apoio a Vítimas</h3><p>Informação, orientação e encaminhamento para respostas especializadas.</p></div><div class="svc"><h3>Consultoria e Apoio Técnico a Instituições</h3><p>Análise, planeamento, organização e desenvolvimento de respostas de intervenção social.</p></div></div>
-    <ul class="checks" aria-label="Posso apoiar na"><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Compreensão e avaliação de situações sociais e familiares</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Identificação de direitos, respostas sociais, apoios e benefícios disponíveis</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Definição de estratégias e planos de intervenção ajustados a cada realidade</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Articulação com instituições, serviços e recursos da comunidade</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Promoção da autonomia, capacitação e desenvolvimento de competências</span></li><li><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Construção de respostas individualizadas e acompanhamento de processos de mudança</span></li></ul>
+    <div><div class="svc"><h3>Avaliação Social</h3><p>Compreender, com rigor, a situação social, familiar e comunitária.</p></div><div class="svc"><h3>Acompanhamento Familiar</h3><p>Acompanhamento personalizado para definir e alcançar objetivos.</p></div><div class="svc"><h3>Direitos, Apoios e Benefícios</h3><p>Informação e orientação para aceder a apoios e prestações sociais.</p></div><div class="svc"><h3>Mediação e Trabalho em Rede</h3><p>Ligação entre pessoas, famílias, instituições e serviços.</p></div><div class="svc"><h3>Apoio em Situações de Vulnerabilidade</h3><p>Apoio em situações de risco, exclusão social ou crise familiar.</p></div><div class="svc"><h3>Apoio a Vítimas</h3><p>Informação, orientação e encaminhamento para respostas especializadas.</p></div><div class="svc"><h3>Consultoria e Apoio Técnico a Instituições</h3><p>Apoio técnico a instituições na análise, planeamento e organização de respostas sociais.</p></div></div>
   </div>
 </section>
 
@@ -225,13 +231,13 @@
   <div class="wrap">
     <div>
       <h2>Vamos conversar?</h2>
-      <p class="intro">Marque o seu atendimento online ou presencial, ou contacte-me por e-mail.</p>
+      <p class="intro">Marque diretamente na agenda online, ou envie-me um e-mail para esclarecer dúvidas antes de marcar.</p>
       <div class="modes"><p class="head2">Atendimento, mediante disponibilidade e marcação prévia</p><div class="mode">
         <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="1.5"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
         <div><b>Online</b><span>Atendimento à distância, mediante agendamento.</span></div>
       </div><div class="mode">
         <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.6 7-12a7 7 0 1 0-14 0c0 5.4 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg></div>
-        <div><b>Presencial</b><span>Mediante disponibilidade.</span></div>
+        <div><b>Presencial, em Rio Tinto (Gondomar)</b><span>Mediante disponibilidade.</span></div>
       </div></div>
       <a class="btn btn-solid" href="https://calendar.app.google/z4NWp3UYE3Hnx9Tc9" target="_blank" rel="noopener">Agendar atendimento</a>
     </div>
@@ -247,11 +253,14 @@
     </div>
   </div>
 </section>
+<div class="alert" role="note">
+  <div class="wrap"><p><b>Este site não é um serviço de emergência.</b> Se estiver em perigo imediato, ligue <b>112</b>. Para apoio a vítimas de crime e violência, pode contactar também a linha da APAV: <b>116 006</b>.</p></div>
+</div>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Patrícia Costa, Assistente Social (Cédula Profissional n.º 12697, OAS) | Técnica de Apoio à Vítima (TAV)</p>
+    <p>Patrícia Costa - Assistente Social</p>
     <p><a href="privacidade.html">Consentimento Informado e Política de Privacidade (RGPD)</a></p>
   </div>
 </footer>
